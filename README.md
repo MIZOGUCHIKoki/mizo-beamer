@@ -1,4 +1,4 @@
-# mybeamer.cls
+# mizo-beamer.cls
 
 Metropolis テーマをベースにしたカスタム Beamer クラスです。LuaLaTeX（推奨）および upLaTeX に対応し、日本語設定・カスタムタイトルページ・強調マクロ・TikZ スタイル・`biblatex` 設定などをあらかじめ組み込んでいます。
 
